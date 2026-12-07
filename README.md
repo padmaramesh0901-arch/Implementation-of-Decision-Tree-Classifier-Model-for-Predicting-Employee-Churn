@@ -22,7 +22,7 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ```
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by: PADMAPRIYA
+Developed by: PADMAPRIYA R
 RegisterNumber: 212224250012
 */
 ```
